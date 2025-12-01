@@ -7,6 +7,8 @@ Rails.application.routes.draw do
   get "/jobber_account_name", to: "jobber_accounts#jobber_account_name"
   get "/clients", to: "clients#index"
 
+  post "/pricing/instant_quote", to: "pricing#instant_quote"
+
   namespace :webhooks do
     post "/", to: "webhook_receiver#index"
   end

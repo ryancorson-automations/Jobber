@@ -274,6 +274,38 @@ Which should look something like this on the frontend:
 - Learn more about Jobber's GraphQL API:
   - [About Jobber's API](https://developer.getjobber.com/docs/#about-jobbers-api)
 
+## Instant pricing proof-of-concept
+
+An address-only pricing endpoint is available to quickly mock out home service pricing flows without waiting on a full Jobber connection. It creates deterministic estimates for lawn care, mulch, holiday lights, leaf cleanup, and snow removal based on a hashed fingerprint of the provided street address.
+
+```bash
+curl -X POST http://localhost:3000/pricing/instant_quote \\
+  -H "Content-Type: application/json" \\
+  -d '{"address": "1010 Maple Crescent, Edmonton"}'
+```
+
+Example response (truncated):
+
+```json
+{
+  "address": "1010 Maple Crescent, Edmonton",
+  "property_profile": {
+    "estimated_lot_sq_ft": 14220,
+    "frontage_feet": 73,
+    "tree_density": 0.31
+  },
+  "services": {
+    "lawn_mowing": {
+      "price": 216.4,
+      "breakdown": { "base_fee": 45, "area_component": 170.64, "complexity_multiplier": 1.02 }
+    }
+  },
+  "mock_photo_url": "/pricing/mock_property.svg"
+}
+```
+
+> These estimates are deterministic and intended for demos and early prototyping; they do not replace on-site assessments.
+
 ## Deployment
 
 This template comes with a `Procfile` configured so you can easily deploy on [Heroku](https://heroku.com), however, you can deploy this API on the platform of your choice.

@@ -1,0 +1,31 @@
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title>Mock property rendering</title>
+  <desc>Stylized aerial illustration of a residential property used as a mock photo for instant pricing estimates.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9ad0f5" />
+      <stop offset="100%" stop-color="#e6f3ff" />
+    </linearGradient>
+    <linearGradient id="lawn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7ac37a" />
+      <stop offset="100%" stop-color="#4d9b4f" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)" />
+  <rect x="40" y="60" width="560" height="240" rx="18" fill="url(#lawn)" stroke="#367a36" stroke-width="4" />
+  <rect x="250" y="130" width="140" height="100" rx="8" fill="#f6f0e4" stroke="#d2c2a4" stroke-width="4" />
+  <polygon points="250,130 320,85 390,130" fill="#e3d0b0" stroke="#c2ad86" stroke-width="4" />
+  <rect x="290" y="170" width="30" height="60" fill="#c4d7e0" stroke="#9aa8b3" stroke-width="4" />
+  <rect x="245" y="200" width="40" height="30" fill="#c4d7e0" stroke="#9aa8b3" stroke-width="4" />
+  <rect x="355" y="200" width="40" height="30" fill="#c4d7e0" stroke="#9aa8b3" stroke-width="4" />
+  <rect x="440" y="205" width="90" height="70" rx="10" fill="#f3f3f3" stroke="#cccccc" stroke-width="4" />
+  <rect x="445" y="210" width="80" height="60" rx="8" fill="#e4edf3" />
+  <line x1="90" y1="260" x2="200" y2="260" stroke="#d8b38e" stroke-width="12" stroke-linecap="round" />
+  <line x1="200" y1="260" x2="260" y2="230" stroke="#d8b38e" stroke-width="12" stroke-linecap="round" />
+  <circle cx="130" cy="180" r="26" fill="#3f7f3f" stroke="#2b562b" stroke-width="4" />
+  <circle cx="170" cy="150" r="32" fill="#3f7f3f" stroke="#2b562b" stroke-width="4" />
+  <circle cx="470" cy="150" r="24" fill="#3f7f3f" stroke="#2b562b" stroke-width="4" />
+  <circle cx="520" cy="120" r="30" fill="#3f7f3f" stroke="#2b562b" stroke-width="4" />
+  <rect x="70" y="120" width="60" height="16" rx="8" fill="#ffffff" opacity="0.7" />
+  <text x="100" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2a5b2a">Estimate</text>
+</svg>
